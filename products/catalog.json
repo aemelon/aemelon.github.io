@@ -1,0 +1,22 @@
+[
+  {
+    "task": "mai",
+    "slug": "orbit",
+    "name": "Orbit DX",
+    "version": "2.0",
+    "description": "maimai DX 模拟器。内置 7 首曲目、24 张谱面，可跟着指法示范变速练习。",
+    "file": "OrbitDX-2.0.html",
+    "bytes": 2935580,
+    "sha256": "a1dccd6939b25b07c09708bb25cb81e36d70146a249c082a6e5c4ae44dd7bf18"
+  },
+  {
+    "task": "prism",
+    "slug": "pulse",
+    "name": "PULSE",
+    "version": "1.0",
+    "description": "4K–7K 下落式音游。7 首曲目、112 种谱面组合，支持键盘和多指触控。",
+    "file": "4-7k_v1.0.html",
+    "bytes": 2115019,
+    "sha256": "0d0394ceb46e634d6673951b203927aaa8d42d61ccc889eebbd967f56e2fbbaa"
+  }
+]
