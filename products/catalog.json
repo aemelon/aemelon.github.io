@@ -4,7 +4,7 @@
     "slug": "orbit",
     "name": "Orbit DX",
     "version": "3.0",
-    "description": "maimai DX 模拟器。内置 7 首曲目、24 张谱面，可跟着指法示范变速练习。",
+    "description": "maimai DX 模拟器。内置 8 首曲目、26 张谱面，可跟着指法示范变速练习。",
     "file": "OrbitDX-3.0.html",
     "bytes": 3408426,
     "sha256": "8892ca628b7ec7707c5324c121dcc7f383f49dd639fde957fdf7552ee73228be"
