@@ -13,10 +13,10 @@
     "task": "prism",
     "slug": "pulse",
     "name": "PULSE",
-    "version": "1.1",
+    "version": "1.2",
     "description": "4K–7K 下落式音游。7 首曲目、112 种谱面组合，支持键盘和多指触控。",
-    "file": "4-7k_v1.1.html",
-    "bytes": 2274805,
-    "sha256": "efb36ea1000193a5b6e0897a0affd49a19328c46b31fe4397ce8af478b8a1953"
+    "file": "4-7k_v1.2.html",
+    "bytes": 2274809,
+    "sha256": "d2a31780027437f85875d1c16de4d66b7966c11c0e5ff30c08cbe75ae8a9ebe9"
   }
 ]
